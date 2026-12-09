@@ -1,0 +1,15 @@
+Telsiz çekmiyorsa ilk bakılacak yer antendir.
+
+Kırık, ezik, gevşek ya da başka bir frekans bandı için üretilmiş anten menzili belirgin biçimde kısaltır. Anten sağlamsa sırayla:
+
+1. Aynı noktada başka bir telsizle karşılaştırın. Diğeri rahat haberleşiyorsa sorun bu telsizde; bütün telsizler zorlanıyorsa sorun kapsamada ya da rölede.
+2. Bataryanın dolu olduğundan emin olun.
+3. Röle kullanıyorsanız doğrudan kanalda, yakın mesafede deneyin.
+
+Hasarlı antenle ya da antensiz gönderim yapmayın: yansıyan güç verici katına zarar verebilir.
+
+Arıza tablosunun tamamı: technorf.com.tr/blog/telsiz-cekmiyor-menzil-neden-duser
+
+Telsiz kullanan ekibinizle paylaşın.
+
+#telsiz #telsiztamiri #telsizarıza #hyteratelsiz

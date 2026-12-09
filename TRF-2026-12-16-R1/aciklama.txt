@@ -1,0 +1,11 @@
+Kriz anında mobil şebekeler yoğunlaşabilir, baz istasyonları hasar görebilir, kapalı alanlarda çekim düşebilir.
+
+Telsiz tek tuşla grup çağrısı sağlar: güvenlik, teknik ekip, İSG ve kriz masası aynı anda duyar. Doğru planlanmış DMR, TETRA ya da röleli sistemde kapsama, gruplar ve öncelikli çağrılar kuruma göre tasarlanır.
+
+PoC telsizler GSM ve internete bağlı olduğundan yüksek riskli planlarda RF tabanlı sistemle birlikte kurgulanmalıdır.
+
+Telsiz telefonun yerine değil, kriz anında operasyonu ayakta tutan ayrı bir güvenlik katmanıdır.
+
+Ayrıntı: technorf.com.tr/blog/acil-durum-ve-kriz-yonetiminde-telsiz-sistemlerinin-rolu-nedir
+
+#telsiz #afethaberleşmesi #acildurumhaberleşmesi #dmrtelsiz

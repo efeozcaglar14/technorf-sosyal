@@ -1,0 +1,9 @@
+Röle, telsiz sinyalini alıp daha geniş bir alana yeniden yayınlayan istasyondur.
+
+Röle yoksa telsizler aynı kanal üzerinden doğrudan birbirini duyar (simpleks). Röleli sistemde el telsizi rölenin giriş frekansına gönderir; röle sinyali alır ve çıkış frekansından yeniden yayınlar (dupleks ya da röleli çalışma).
+
+Kapsamadaki fark, röle anteninin doğru yükseklikte, doğru anten ve kabloyla kurulmasından gelir. Fabrika, kampüs, OSB, maden, liman ve çok katlı tesislerde röleli yapı değerlendirilmelidir.
+
+Ayrıntı: technorf.com.tr/blog/simpleks-ve-dupleks-haberlesme-arasindaki-farklar
+
+#telsiz #telsizrölesistemi #dmrtelsiz #telsizhaberleşme

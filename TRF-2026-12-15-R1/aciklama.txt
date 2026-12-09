@@ -1,0 +1,9 @@
+IP67 ya da IP68 bir telsizin her koşulda sınırsız su geçirmez olduğu anlamına gelmez.
+
+IP sınıfı belirli test koşullarını anlatır. Cihazın yaşı, tam oturmayan batarya, açık kalan aksesuar kapağı ve yıpranmış contalar korumayı zayıflatır. Tuzlu su, çamurlu su ve kimyasallar yağmurla aynı riski taşımaz.
+
+Telsiz suya düştüyse, çalışıyor görünse bile şarja takmadan teknik servise kontrol ettirin.
+
+Ayrıntı: technorf.com.tr/blog/suya-maruz-kalan-telsiz-icin-ne-yapilmalidir
+
+#telsiz #profesyoneltelsiz #telsizteknikservis #endüstriyelhaberleşme

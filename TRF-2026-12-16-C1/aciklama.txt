@@ -1,0 +1,10 @@
+Simpleks mi, dupleks mi? Telsiz sistemi kurarken verilen en temel karar.
+
+Simpleks: telsizler aynı kanal üzerinden doğrudan birbirini duyar; altyapı gerekmez.
+Dupleks (röleli): el telsizi rölenin giriş frekansına gönderir, röle çıkış frekansından daha geniş alana yeniden yayınlar.
+
+Tek binada yakın çalışan ekip için simpleks çoğu zaman yeter. Fabrika, kampüs, OSB, maden, liman ve çok katlı tesislerde röleli dupleks değerlendirilmelidir. Doğru karar saha keşfiyle verilir.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/simpleks-ve-dupleks-haberlesme-arasindaki-farklar
+
+#telsiz #telsizrölesistemi #rfmühendisliği #dmrtelsiz

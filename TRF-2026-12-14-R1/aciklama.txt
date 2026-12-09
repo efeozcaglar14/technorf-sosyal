@@ -1,0 +1,9 @@
+VHF anteni UHF telsize (ya da tersi) takmayın.
+
+Anten belirli bir frekans bandı için üretilir; başka bant için üretilmiş anten menzili belirgin biçimde kısaltır. VHF ve UHF antenleri birbirinin yerine kullanılamaz.
+
+Antensiz ya da hasarlı antenle de gönderim yapmayın: yansıyan güç verici katına zarar verebilir.
+
+Yedek anten alırken bandı kontrol edin; emin değilseniz telsizin model numarasıyla sorun.
+
+#telsiz #antensistemleri #rfmühendisliği #hyteratelsiz

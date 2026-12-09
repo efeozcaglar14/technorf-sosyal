@@ -1,0 +1,9 @@
+Telsiz şarj olmuyorsa arıza üç yerden birindedir: batarya, şarj ünitesi (ya da adaptörü) veya telsizin kendisi.
+
+En hızlı yol çapraz denemedir: bataryayı başka bir ünitede, üniteyi başka bir bataryayla deneyin. Sorun bataryayla yer değiştiriyorsa batarya, ünitede kalıyorsa ünite arızalıdır.
+
+Batarya şişmiş, ısınıyor ya da kokuyorsa kullanmayın ve şarja takmayın.
+
+Sonraki arıza anı için kaydedin. Ayrıntılı rehber: technorf.com.tr/blog/telsiz-sarj-olmuyor-batarya-mi-sarj-cihazi-mi
+
+#telsiz #telsizteknikservis #telsizarıza #hyteratelsiz

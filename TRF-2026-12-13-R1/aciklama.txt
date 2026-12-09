@@ -1,0 +1,9 @@
+Telsiz bataryası şişmişse, ısınıyorsa ya da koku yapıyorsa kullanmayın ve şarja takmayın; doğrudan teknik servise verin.
+
+Batarya doluyor ama vardiyayı tamamlamıyorsa en olası neden kapasite kaybıdır: lityum iyon bataryalar her şarj döngüsünde biraz kapasite kaybeder, sıcakta bu kayıp hızlanır. Yeni bataryayla da süre kısaysa sorun cihazdadır.
+
+Servise gönderirken bataryayı ve şarj ünitesini de ekleyin.
+
+Ayrıntı: technorf.com.tr/blog/telsiz-sarj-olmuyor-batarya-mi-sarj-cihazi-mi
+
+#telsiz #telsizteknikservis #telsiztamiri #hyteratelsiz
