@@ -1,0 +1,9 @@
+SWR, anten hattına gönderilen enerjinin ne kadarının yayıldığını, ne kadarının geri yansıdığını gösterir; değer ne kadar düşükse eşleşme o kadar iyidir.
+
+Yüksek SWR menzil kaybına, karşı tarafa zayıf ulaşan sese, verici katında ısınmaya ve uzun vadede donanım yıpranmasına yol açabilir. Nedeni her zaman anten değildir: ezilmiş ya da su almış kablo, gevşek veya oksitlenmiş konnektör ve yanlış montaj yeri de değeri yükseltir.
+
+İlk kurulumda düzgün olan hat rüzgâr, titreşim ve nemle bozulabilir; periyodik bakımda SWR yeniden ölçülmelidir. İyi SWR şarttır ama tek başına kapsama garantisi değildir.
+
+Ayrıntı: technorf.com.tr/blog/anten-swr-ayari-rehberi
+
+#telsiz #antensistemleri #rfmühendisliği #telsizteknikservis
