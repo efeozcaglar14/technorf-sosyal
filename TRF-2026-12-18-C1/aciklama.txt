@@ -1,0 +1,9 @@
+Röle anteni ile el telsizi anteni aynı şey değildir: el telsizi anteni kullanıcının iletişimini, röle anteni bütün sistemin kapsamasını belirler.
+
+El telsizi anteni kullanıcıyla birlikte hareket eder; ergonomi, esneklik, darbe dayanımı ve doğru frekans bandı önemlidir. Röle anteni direk, çatı ya da kulede sabit durur; rüzgâr, UV, korozyon ve yıldırım riskine açıktır.
+
+Röle tarafında anten ile röle arasında uzun koaksiyel kablo vardır; kablo uzadıkça kayıp artar. Bu yüzden kablo tipi, konnektör, izolasyon ve ölçüm sonucu da kararın parçasıdır.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/repeater-anteni-ile-el-telsizi-anteni-arasindaki-farklar-nelerdir
+
+#telsiz #antensistemleri #telsizrölesistemi #rfmühendisliği

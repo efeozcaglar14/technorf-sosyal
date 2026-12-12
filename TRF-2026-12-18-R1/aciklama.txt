@@ -1,0 +1,9 @@
+Hayır: yüksek kazançlı anten her sahada daha iyi kapsama demek değildir. Kazanç, antenin enerjiyi belirli bir düzlemde ne kadar yoğunlaştırdığını anlatır.
+
+Kazanç arttıkça dikey yayılım açısı daralabilir; sinyal uzağa daha iyi giderken antenin hemen altında ve farklı katlarda zayıf bölgeler oluşabilir. Açık sahada avantaj olan anten, çok katlı binada, otoparkta ya da raflı depoda sorun yaratabilir.
+
+Uzun ya da kalitesiz kablo, kötü konnektör, su alma ve oksitlenme de kazancın önemli bir kısmını boşa düşürebilir. Doğru kazanç, keşif ve ölçümle doğru saha için seçilir.
+
+Ayrıntı: technorf.com.tr/blog/kazancli-anten-secimi-kapsamayi-nasil-etkiler
+
+#telsiz #antensistemleri #rfmühendisliği #profesyoneltelsiz
