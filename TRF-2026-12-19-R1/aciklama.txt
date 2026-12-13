@@ -1,0 +1,9 @@
+Araç telsizinde antenin yeri, çıkış gücünden bile fazla fark yaratabilir: aynı telsiz ve aynı antenle konum değişince kapsama, ses kalitesi ve parazit seviyesi değişir.
+
+Çoğu araçta en dengeli nokta tavanın ortasıdır; çevrede simetrik bir metal yüzey oluşur ve yayın deseni daha dengeli dağılır. Çamurluk, bagaj kapağı ya da tampon pratik görünse de yayını bir yöne kaydırabilir; hareketli kapaklarda kablo kırılması, konnektör gevşemesi ve su alma riski artar.
+
+Kablo yolu da anten kadar önemlidir: kapı fitilinde ezilen, keskin bükülen ya da sıcak motor parçalarına yakın geçen kablo kayıp ve arıza demektir. Yer seçildikten sonra SWR ölçülmeli ve kayda geçmeli; filolarda önce pilot araç, sonra ortak montaj standardı.
+
+Ayrıntı: technorf.com.tr/blog/arac-telsizinde-anten-yeri-performansi-nasil-etkiler
+
+#telsiz #antensistemleri #rfmühendisliği #telsizteknikservis
