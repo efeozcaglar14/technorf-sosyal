@@ -1,0 +1,11 @@
+Manyetik anten geçici ve esnek kullanım için pratiktir; uzun süreli filo kullanımında sabit montaj genellikle daha kontrollü bir mühendislik zemini sağlar. Ama asıl farkı kurulum kalitesi yaratır.
+
+Manyetik anten araç delinmeden takılır, başka araca taşınabilir; kiralık araçlar, geçici saha ekipleri ve testler için uygundur. Riskleri de bilinmeli: kapı fitilinde ezilen kablo, hızda yer değiştiren anten, yanlış noktaya konan taban.
+
+Sabit montajda kablo gizlenir, konnektörler korunur ve filo genelinde aynı kurulum standardı uygulanır; yanlış delik ya da kötü sızdırmazlık ise sorun çıkarır, bu yüzden montajı deneyimli teknik servis yapmalıdır.
+
+Hangisi seçilirse seçilsin SWR gerçek araç üzerinde ölçülmelidir: katalogdaki frekans aralığı her araçta aynı sonucu vermez.
+
+Ayrıntı: technorf.com.tr/blog/manyetik-anten-ve-sabit-montaj-anten-karsilastirmasi
+
+#telsiz #antensistemleri #telsizteknikservis #profesyoneltelsiz
