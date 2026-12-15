@@ -1,0 +1,9 @@
+Telsizin kaç kilometre çektiğinin tek bir cevabı yoktur: aynı telsiz düz ovada 15 kilometre, şehir içinde 1 kilometre, bir bodrum katta 20 metre gidebilir.
+
+Menzili belirleyen, sinyalin yol boyunca ne kadar zayıfladığıdır. Bunu bağlantı bütçesi hesaplar: verici gücüne anten kazançları eklenir, kablo kayıpları ve yol kaybı çıkarılır; sonuç alıcının hassasiyetinden yeterince yüksekse bağlantı kurulur.
+
+En önemli çıkarım: cihaz gücünü 4 W'tan 5 W'a çıkarmak yalnız 1 dB kazandırır. Anten yüksekliği, kablo kaybı ve doğru anten çok daha fazla fark yaratır. Kapsama problemi neredeyse hiçbir zaman cihaz gücüyle çözülmez.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/rf-kapsama-analizi-nasil-yapilir
+
+#telsiz #rfmühendisliği #antensistemleri #telsizrölesistemi

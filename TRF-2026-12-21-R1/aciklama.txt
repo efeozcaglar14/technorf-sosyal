@@ -1,0 +1,9 @@
+Bodrum ve otoparkta telsizin çekmemesi çoğu zaman cihaz arızası değildir: betonarme, perde duvarlar, metal yüzeyler, düşük tavan, kolonlar ve park halindeki araçlar sinyali zayıflatır.
+
+Kalıcı çözüm cihaz gücünü gelişigüzel artırmak değil, alanın RF davranışını ölçüp doğru kapsama mimarisini kurmaktır. İlk adım RF keşif: sinyal hangi katta kayboluyor, rampada mı, yangın merdiveninde mi, ekip nerede kopuyor?
+
+Ardından doğru konumlanmış DMR röle ve gerekirse dağıtılmış anten sistemi (DAS) gelir. Jeneratör, pano ve pompa odaları gibi teknik hacimler de kapsamaya dahil edilmeli; kurulumdan sonra en alt kat dahil sahada test yapılmalıdır.
+
+Ayrıntı: technorf.com.tr/blog/bodrum-ve-otopark-alanlarinda-telsiz-kapsama-alani-nasil-artirilir
+
+#telsiz #antensistemleri #telsizrölesistemi #dmrtelsiz
