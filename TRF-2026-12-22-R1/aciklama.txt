@@ -1,0 +1,9 @@
+Evet, küçük bir konnektör kapsamayı daraltabilir: sinyal telsizden antene kadar birçok bağlantıdan geçer ve her noktada düşük kayıp, sağlam temas ve doğru ekranlama gerekir.
+
+Uygun olmayan konnektör yansıma, ısınma, zayıf alma, yayın gücü düşüşü, parazit, kesik kesik ses ve kapsama daralmasına neden olabilir. Kabloya tam oturmayan bağlantı ilk gün çalışıyor gibi görünse de titreşim, sıcaklık değişimi ve nemle gevşeyebilir.
+
+Dış ortamda izolasyon, su sızdırmazlık bandı ve mekanik sabitleme gerekir. Bakımda gevşeme, oksitlenme, nem izi ve kırık merkez pin aranır; görsel kontrol anten hattı ve SWR ölçümüyle doğrulanır.
+
+Ayrıntı: technorf.com.tr/blog/rf-konnektor-secimi-neden-onemlidir
+
+#telsiz #antensistemleri #rfmühendisliği #telsizteknikservis
