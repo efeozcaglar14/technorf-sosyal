@@ -1,0 +1,9 @@
+Birkaç noktadan konuşup "ses geliyor" demek kapsama testi değildir. Kapsama testi, sistem teslim edilmeden önce haberleşmenin sahada gerçekten güvenilir çalıştığını gösteren adımdır.
+
+Önce kullanım senaryosu netleşir: hangi ekip nerede çalışıyor, hangi alanlar kritik, acil durumda hangi kanal kullanılacak. Ardından karşılıklı çağrı testi yapılır; röleli sistemde telsizin röleye erişimi, röleden dönüş kalitesi ve bölgeler arası konuşma sürekliliği kontrol edilir. Kapalı alanlarda kat, koridor, merdiven, asansör çevresi, otopark ve teknik hacimler ayrı ayrı gezilir.
+
+Analogda zayıflama cızırtı olarak kademeli hissedilir; DMR'de ses eşiğe kadar temiz kalır, eşik aşılınca çağrı kesilebilir. Zayıf bölgeler ve öneriler raporlanır; anten, kablo, programlama ya da bina değişince test tekrarlanmalıdır.
+
+Ayrıntı: technorf.com.tr/blog/profesyonel-telsiz-kurulumunda-kapsama-testi-nasil-yapilir
+
+#telsiz #rfmühendisliği #dmrtelsiz #telsizrölesistemi

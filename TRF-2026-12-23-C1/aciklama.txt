@@ -1,0 +1,9 @@
+Geçici kapsama alanı, kalıcı altyapı olmayan ya da mevcut kapsamanın yetmediği sahalarda telsiz haberleşmesini hızla çalışır hâle getiren planlı bir mühendislik işidir: şantiye, açık hava etkinliği, bakım duruşu, afet koordinasyon noktası.
+
+İlk soru "kaç telsiz?" değil, "kim, nerede, ne zaman, kiminle konuşacak?" Ardından RF keşif gelir: sinyalin zayıfladığı yerler, anten yüksekliği ve rölenin en verimli çalışacağı nokta ölçümle belirlenir. Taşınabilir rölenin başarısı yalnız gücüne değil; anten tipine, yüksekliğe, kablo kaybına, çevredeki metale ve enerji sürekliliğine bağlıdır.
+
+Sahaya göre analog, DMR, PoC ya da hibrit yapı seçilir. Konuşma grupları ve acil çağrı doğru programlanmalı; operasyon boyunca batarya, yedek telsiz ve anten bağlantıları kontrol edilmelidir.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/gecici-kapsama-alani-kurulumu-nasil-yapilir
+
+#telsiz #telsizrölesistemi #dmrtelsiz #endüstriyelhaberleşme
