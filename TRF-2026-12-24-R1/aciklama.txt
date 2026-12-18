@@ -1,0 +1,11 @@
+Acil çağrı butonuna basıldığında telsiz, önceden tanımlanmış alarm senaryosunu başlatır: personelin uzun açıklama yapmasına gerek kalmadan "acil durum var" bilgisi doğru gruba, doğru öncelikle iletilir.
+
+Ama buton tek başına yetmez. Alarmın hangi gruba düşeceği, normal çağrıların kesilip kesilmeyeceği ve merkezde kimin bildirim alacağı programlamayla önceden belirlenmelidir.
+
+Güvenlik görevlileri, bakım teknisyenleri, enerji arıza ekipleri, maden ve liman personeli, hastane güvenliği ve belediye saha ekipleri bu özellikten doğrudan yararlanır. Butona basılamayan durumlar için man down ve yalnız çalışan (lone worker) işlevleri vardır; her telsizde aynı seviyede bulunmayabilir, model ve lisans birlikte teyit edilmelidir.
+
+Buton, batarya, alarm hedefi ve kapsama periyodik olarak test edilmelidir.
+
+Ayrıntı: technorf.com.tr/blog/acil-cagri-butonu-olan-telsizler-kimler-icin-uygundur
+
+#telsiz #acildurumhaberleşmesi #dmrtelsiz #profesyoneltelsiz
