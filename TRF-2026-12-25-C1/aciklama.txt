@@ -1,0 +1,9 @@
+Analog, DMR, TETRA ve PoC birbirinin daha iyi ya da daha kötü sürümü değildir; farklı sorunları çözerler. Doğru teknolojiyi, kurumunuzun ne kadar kesintiyi tolere edebileceği belirler.
+
+Analog, az kullanıcılı ve tek sahalı işlerde hâlâ yeterli olabilir. DMR tek kanalda iki görüşme taşır; cihaz kimliği, konuşma grupları ve acil çağrı önceliği sunar, ama doğru programlanmalıdır. TETRA, kesintinin can ya da kritik altyapı riski demek olduğu yerler içindir. PoC ise operatör kapsaması olan her yerde kendi röleniz olmadan konuşturur; karşılığında o şebekeye bağımlıdır.
+
+Pek çok kurumda cevap tek teknoloji değil, hibrit yapıdır: tesis içinde DMR, dışarıdaki ekiplerde PoC.
+
+Kaydedin, karar toplantısında açın. Ayrıntı: technorf.com.tr/blog/analog-dmr-tetra-poc-karsilastirmasi
+
+#telsiz #dmrtelsiz #tetra #profesyoneltelsiz

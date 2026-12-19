@@ -1,0 +1,9 @@
+Lone worker (yalnız çalışan) özelliği açık bir telsiz, belirlenen süre dolunca personelden iyi olduğunu onaylamasını ister. Onay gelmezse otomatik alarm üretebilir ve güvenlik amirini, kontrol odasını ya da belirlenen grubu uyarabilir.
+
+Acil çağrı butonuna kişinin kendisi basar; lone worker ise kişi basamayacak durumdayken zaman aşımıyla devreye girer. Man down düşme ya da hareketsizlik gibi durumları algılar. İkisi birlikte kullanıldığında daha güçlü bir güvenlik katmanı oluşur.
+
+Özelliği açmak tek başına yetmez: süre, ön uyarı ve alarm hedefi sahaya göre programlanmalı, personel eğitilmeli ve sistem düzenli test edilmelidir.
+
+Ayrıntı: technorf.com.tr/blog/lone-worker-ozelligi-nedir
+
+#telsiz #işgüvenliği #dmrtelsiz #profesyoneltelsiz
