@@ -1,0 +1,11 @@
+Deprem sonrası haberleşme planı, hangi ekibin hangi kanaldan konuşacağını önceden belirler; rafta birkaç telsiz bekletmek plan değildir.
+
+Plan cihaz listesinden önce görev listesiyle başlar: kriz masası, saha keşif, güvenlik, sağlık ve lojistik ekiplerinin kiminle konuşacağı ve kimin öncelik alacağı yazılır. Kapsama da harita üzerinde değil, toplanma alanı, otopark ve bodrum kat gibi noktalarda ölçülerek değerlendirilir.
+
+Röle devre dışı kalırsa geçilecek simpleks kanal kullanıcı eğitiminde açıkça anlatılmalıdır. UPS, jeneratör bağlantısı ve akü süresi haberleşmenin sürekliliğini belirler.
+
+Cihazlar isim isim dağıtılır, bakım takvimi yazılı olur ve plan düzenli tatbikatla denenir.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/deprem-sonrasi-haberlesme-plani-nasil-hazirlanir
+
+#telsiz #afethaberleşmesi #acildurumhaberleşmesi #profesyoneltelsiz
