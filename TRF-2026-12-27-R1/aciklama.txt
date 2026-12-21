@@ -1,0 +1,11 @@
+Haberleşme tatbikatı yalnız telsizlerin çalışıp çalışmadığını görmek için yapılmaz; kriz anında kimin hangi kanaldan konuşacağını ve sistemin yoğunlukta nasıl davranacağını önceden sınar.
+
+Önce hedef yazılır: acil çağrı prosedürünü denemek, röleli sistemin kapasitesini görmek ya da yedek haberleşmeye geçiş süresini ölçmek. Test tek kullanıcıyla değil, gerçek kullanıcı sayısına yakın yoğunlukla yapılır.
+
+Bodrum, tünel, asansör holü ve metal yoğun üretim hattı ayrıca denenir; "ses geliyor" demek yerine çağrının net ulaşıp ulaşmadığı ve tekrar gerekip gerekmediği kayda geçer. Teklifte ya da şartnamede acil alarm, yalnız çalışan veya düşme algılama varsa bunlar da gerçekten denenir.
+
+Sonunda ölçülebilir bir rapor hazırlanır: hangi bölgede kapsama zayıftı, kaç çağrı tekrarlandı, hangi batarya erken bitti, yedek kanal ne kadar sürede devreye girdi.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/acil-durum-ekipleri-icin-haberlesme-tatbikati-nasil-planlanir
+
+#telsiz #afethaberleşmesi #acildurumhaberleşmesi #profesyoneltelsiz
