@@ -1,0 +1,11 @@
+İtfaiye için en uygun telsiz sistemi "en güçlü cihaz" değildir; kapsama, yedeklilik, araç entegrasyonu, merkez bağlantısı ve bakımın birlikte planlandığı altyapıdır.
+
+DMR, birçok belediye itfaiyesi ve kurumsal acil müdahale ekibi için güçlü bir denge sunar. TETRA; büyükşehir ölçeğinde, çok kurumlu ve yüksek süreklilik isteyen yapılarda değerlendirilir.
+
+Araç telsizi merkez ve röle bağlantısını güçlendirir, el telsizi olay yerindeki ekip içi haberleşmeyi korur. Bodrum, otopark, tünel ve kalın betonarme yapılar için bina içi kapsama ayrıca incelenir.
+
+ATEX telsiz her operasyonda zorunlu değildir; yanıcı gaz, buhar ya da patlayıcı atmosfer riski olan sahalarda kendinden güvenli cihaz ihtiyacı doğabilir.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/itfaiye-ve-acil-durum-mudahale-ekipleri-icin-en-uygun-telsiz-sistemi-nedir
+
+#telsiz #itfaiye #afethaberleşmesi #dmrtelsiz #tetra

@@ -1,0 +1,13 @@
+Afet hazırlığında ilk soru "hangi telsiz daha iyi?" değildir. Kriz anında hangi ekibin, hangi bölgede, hangi yedeklilikle ve hangi komutaya bağlı çalışacağıdır.
+
+Enerji: Kapsaması iyi tasarlanmış bir sistem bile elektrik yoksa zayıf halka olur. Rölede akü, UPS ya da jeneratör; el telsizlerinde yedek batarya ve şarj planı gerekir.
+
+Kapsama: Bodrum, otopark, tünel ve kalın betonarme yapılar ayrıca ölçülür. Kapalı alan kapsaması şartnamede ayrı bir başlık olarak yazılır.
+
+Komuta ve yedeklilik: Kriz masası ekipleri görebilmeli, çağrıları önceliklendirebilmeli. PoC pratik bir katmandır, ama mobil şebekeye bağlı olduğu için tek başına omurga sayılmaz.
+
+Bakım: Sistem satın alındığı gün değil, düzenli çalışır tutulduğu sürece değerlidir.
+
+Kaydedin, ekibinizle birlikte işaretleyin. Ayrıntı: technorf.com.tr/blog/afet-hazirligi-icin-kurumlar-hangi-haberlesme-cozumunu-secmelidir
+
+#telsiz #afethaberleşmesi #profesyoneltelsiz #telsizrölesistemi
