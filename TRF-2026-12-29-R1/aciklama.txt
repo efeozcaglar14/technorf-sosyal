@@ -1,0 +1,9 @@
+Küçük ve kritik olmayan ekiplerde telefon grubu yeterli olabilir. Ekip büyüdüğünde, vardiya ve görev disiplini gerektiğinde ise PoC telsiz daha verimli bir çözüme dönüşür.
+
+Mesajlaşma grubunda bildirim kaçabilir, acil konu sıradan mesajların arasında kaybolabilir. PoC (Push-to-Talk over Cellular) telsizde kullanıcı tuşa basar ve ilgili gruba doğrudan seslenir; kullanıcı profilleri ve grup yetkileri daha sistematik yönetilir.
+
+Önemli sınır: PoC telsiz de telefon grubu da hücresel kapsamadan etkilenir. Şebekeden bağımsız çalışması gereken ya da görev kritik süreklilik isteyen kurumlarda DMR ve TETRA güçlü seçeneklerdir; bazı projelerde doğru model ikisini birlikte kullanan hibrit yapıdır.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/poc-telsiz-mi-gsm-grubu-mu-daha-verimlidir
+
+#telsiz #poctelsiz #baskonuş #profesyoneltelsiz
