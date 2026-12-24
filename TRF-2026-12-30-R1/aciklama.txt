@@ -1,0 +1,9 @@
+Acil durumda sesli tarif her zaman yetmez: personel konuşamayacak durumda olabilir ya da panikle yanlış yer bildirebilir. Konum bilgisi bu belirsizliği azaltır.
+
+Açık sahada GPS özellikli telsizler güçlü bir temeldir. Hastane, fabrika, depo, otopark ve tünelde ise yalnız GPS yeterli olmayabilir; beacon, Wi-Fi ya da Bluetooth gibi kapalı alan katmanlarıyla desteklenir.
+
+Dispatch yazılımında operatör alarmın kaynağını, son bilinen konumu ve bağlı ekibi görebilir. Ancak kapsama zayıfsa alarm merkeze geç ulaşabilir; bu yüzden konumlandırma, telsiz kapsamasıyla birlikte planlanır.
+
+Kaydedin. Ayrıntı: technorf.com.tr/blog/acil-durumlarda-personel-konumlandirma-rehberi
+
+#telsiz #işgüvenliği #dmrtelsiz #profesyoneltelsiz

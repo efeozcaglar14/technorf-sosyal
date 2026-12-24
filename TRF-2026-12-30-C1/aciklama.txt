@@ -1,0 +1,13 @@
+İSG'de acil haberleşmenin amacı yalnız personelin birbirini duyması değildir: çağrının doğru kişiye düşmesi, ekibin doğru yere yönlendirilmesi ve olayın kayıt altına alınmasıdır.
+
+Çağrı: Acil çağrı tuşu, doğru programlandığında belirli bir gruba, vardiya amirine, güvenlik noktasına ya da komuta merkezine öncelikli iletilebilir. Cihaz kimliği, zaman ve mümkünse konum da görülebilmelidir.
+
+Riskli alan: Patlayıcı atmosfer oluşma riski olan yerlerde standart telsiz uygun olmayabilir; ATEX ya da kendinden güvenli cihaz, ortam sınıflandırmasına göre seçilir.
+
+Kayıt: Ses kaydı ve olay raporu; eğitim, denetim ve kök neden analizinde işe yarar.
+
+Acil durum planı yazılı olabilir; ama sahada personel doğru kişiye ulaşamıyorsa plan eksik kalır.
+
+Kaydedin, İSG ekibinizle paylaşın. Ayrıntı: technorf.com.tr/blog/isg-ekipleri-icin-acil-haberlesme-sistemleri
+
+#telsiz #işgüvenliği #isg #profesyoneltelsiz
