@@ -1,0 +1,13 @@
+Telsiz şartnamesi yalnız "şu kadar el telsizi alınacaktır" demek değildir: kapsama, altyapı, programlama, kabul testi ve servis de yazılmalıdır.
+
+Kapsama: "Tüm tesiste çeksin" yoruma açıktır. Öncelikli bölgeleri, kritik geçiş noktalarını, güvenlik noktalarını ve kapalı alanları tek tek belirtin.
+
+Programlama: Hangi kanal planının uygulanacağı, kullanıcı gruplarının nasıl ayrılacağı ve programlama yedeğinin verilip verilmeyeceği açık olsun.
+
+Kabul testi: Test noktaları, senaryo ve beklenen sonuç önceden yazılırsa süreç iki taraf için de daha objektif ilerler.
+
+Marka yerine performans, uyumluluk ve servis koşullarını tarif edin.
+
+Kaydedin, şartname yazarken açın. Ayrıntı: technorf.com.tr/blog/ihale-ve-teknik-sartname-surecinde-telsiz-sistemi-nasil-tanimlanmalidir
+
+#telsiz #teknikşartname #profesyoneltelsiz #telsizrölesistemi
