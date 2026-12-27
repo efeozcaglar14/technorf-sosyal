@@ -1,0 +1,11 @@
+Dijital telsize geçmek, yalnız cihazı değiştirmek değildir. Kapsama, röle, kanal yapısı ve programlama birlikte ele alınmazsa eski sorunlar sürebilir.
+
+Ne zaman geçmeli? Kanal sürekli meşgulse, kimin konuştuğu anlaşılmıyorsa ya da farklı ekiplerin ayrılması gerekiyorsa.
+
+Nasıl geçmeli? Küçük ekiplerde bütün cihazlar aynı anda geçirilebilir. Çok lokasyonlu işletmelerde kritik ekipler önce dijitale alınır, analog cihazlar bir süre yardımcı kullanımda tutulabilir.
+
+Mevcut anten, kule ya da enerji altyapısı bazı projelerde değerlendirilebilir; karar saha ölçümü ve teknik incelemeden sonra verilir.
+
+Kaydedin, geçişi planlarken açın. Ayrıntı: technorf.com.tr/blog/analogdan-dijitale-gecis-rehberi
+
+#telsiz #dmrtelsiz #dijitaltelsiz #profesyoneltelsiz
