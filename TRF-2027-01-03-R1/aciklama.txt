@@ -1,0 +1,9 @@
+Telsiz bakımı için tek ve değişmez bir süre yoktur: az kullanılan cihazlarda yılda bir kontrol yeterli olabilir, vardiyalı ve yoğun kullanımda çoğu zaman yetmez.
+
+Başlangıç için: standart kurumsal kullanımda yılda en az bir kez, vardiyalı tesislerde altı ayda bir, yoğun saha operasyonlarında üç ila altı ay arası planlanabilir.
+
+Bakım tamir değildir. Sağlam görünen cihazın bataryası, anteni, mikrofonu, bas-konuş tuşu, aksesuar soketi ve şarj temasları da kontrol edilir. Röle kullanıyorsanız anten hattı ve güç kaynağı da aynı plana girer.
+
+Kaydedin, bakım takvimini yaparken açın. Ayrıntı: technorf.com.tr/blog/periyodik-telsiz-bakimi-ne-siklikla-yapilmalidir
+
+#telsiz #telsizteknikservis #telsizbakımı #profesyoneltelsiz
