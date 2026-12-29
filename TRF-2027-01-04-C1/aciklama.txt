@@ -1,0 +1,13 @@
+El telsizi seçimi modelle değil, sahayla başlar: cihazı kim, nerede, hangi yoğunlukta ve hangi risk altında kullanacak?
+
+Ortam: Patlayıcı atmosfer riski olan tesislerde standart telsiz doğru olmayabilir; ATEX özellikli cihaz ve uygun aksesuar birlikte değerlendirilir.
+
+Batarya: Vardiya süresi, konuşma yoğunluğu, ortam sıcaklığı ve batarya yaşı çalışma süresini etkiler. Uzun vardiyada yedek batarya ve çoklu şarj baştan planlanır.
+
+Aksesuar ve programlama: Kulaklık, mikrofon, kanal isimleri ve kullanıcı grupları cihaz kadar önemlidir.
+
+Sizin sahada en çok hangisi sorun oluyor: batarya mı, ses mi, kapsama mı? Yorumda yazın.
+
+Ayrıntı: technorf.com.tr/blog/hytera-el-telsizi-secim-rehberi
+
+#telsiz #eltelsizi #profesyoneltelsiz #hyteratelsiz
