@@ -1,0 +1,13 @@
+Telsizde cızırtı ve kesik ses çoğu zaman zayıf sinyalin belirtisidir; ilk bakılacak şey sesin nerede bozulduğudur.
+
+Yalnız uzak noktalarda ya da bina içinde bozuluyorsa sorun kapsamadadır. Yakın mesafede bile bozuksa anten, anten soketi ya da alıcı devresi incelenmelidir. Belirli bir cihazın yanında ya da belirli saatlerde bozuluyorsa elektriksel girişim olabilir.
+
+Analog telsizde hışırtı giderek artar. DMR telsizde ses eşiğe kadar temiz kalır, sonra kesik kesik ya da robotik gelir.
+
+Denemeden önce antenin sıkı takılı ve sağlam olduğunu kontrol edin; ezik ya da kırık antenle deneme yapmayın.
+
+Sizin telsizde ses en çok nerede bozuluyor? Yorumda yazın.
+
+Ayrıntı: technorf.com.tr/blog/telsiz-cizirti-yapiyor-kesik-ses-nedenleri
+
+#telsiz #telsiztamiri #telsizteknikservis #dmrtelsiz
